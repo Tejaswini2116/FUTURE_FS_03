@@ -1,44 +1,34 @@
 # 🏥 Kumari Medical And General Stores
 
-A modern and responsive medical store website developed for Kumari Medical And General Stores. The website provides information about medicines, healthcare products, business services, contact details, and store timings.
+A modern, responsive, and user-friendly website developed for **Kumari Medical And General Stores**. This project provides customers with easy access to information about medicines, healthcare products, business services, store timings, and contact details through an attractive and interactive interface.
 
 ## 🌐 Live Demo
 
-https://tejaswini2116.github.io/FUTURE_FS_03/
+**https://tejaswini2116.github.io/FUTURE_FS_03/**
 
 ## 📍 Business Information
 
-**Kumari Medical And General Stores**
-
-Address:
-2-85/1, Maturi Vaari Street,
-Koolla,
-Dr. B.R Ambedkar Konaseema,
-Andhra Pradesh - 533305
-
-Phone:
-9849010973
-
-Timings:
-6:00 AM - 10:00 PM
+* **Store Name:** Kumari Medical And General Stores
+* **Address:** 2-85/1, Maturi Vaari Street, Koolla, Dr. B.R. Ambedkar Konaseema, Andhra Pradesh – 533305
+* **Phone:** +91 9849010973
+* **Business Hours:** 6:00 AM – 10:00 PM
 
 ## ✨ Features
 
-* Responsive Design
-* Professional Medical Store UI
-* About Us Section
-* Services Section
-* Store Highlights
-* Store Gallery
-* Customer Testimonials
-* Google Maps Integration
-* WhatsApp Contact Button
-* Call Now Button
-* Mobile Friendly Layout
-* Smooth Animations
-* Interactive User Experience
+* 📱 Fully Responsive Design
+* 💊 Professional Medical Store Interface
+* ℹ️ About Us Section
+* 🩺 Services Overview
+* ⭐ Store Highlights
+* 🖼️ Image Gallery
+* 💬 Customer Testimonials
+* 🗺️ Google Maps Integration
+* 📲 WhatsApp Contact Button
+* 📞 One-Click Call Button
+* ⚡ Smooth Animations & Interactive UI
+* 📱 Mobile-Friendly Experience
 
-## 🛠 Technologies Used
+## 🛠️ Technologies Used
 
 * HTML5
 * CSS3
@@ -46,21 +36,12 @@ Timings:
 
 ## 🎯 Project Objective
 
-This website was developed to create a strong online presence for Kumari Medical And General Stores and help customers easily access information about healthcare products, services, store timings, and contact details.
-
-## 📞 Contact
-
-Phone: 9849010973
-
-Location:
-Koolla,
-Dr. B.R Ambedkar Konaseema,
-Andhra Pradesh - 533305
+The primary objective of this project is to establish a strong digital presence for **Kumari Medical And General Stores**, enabling customers to quickly access information about products, services, operating hours, and contact details through a modern web platform.
 
 ## 👩‍💻 Developed By
 
-Maturi Tejaswini
+**Maturi Tejaswini**
 
 ## 📄 License
 
-This project was developed for educational and internship purposes.
+This project was created for educational and internship purposes.
